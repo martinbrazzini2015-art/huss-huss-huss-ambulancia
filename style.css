@@ -1,0 +1,85 @@
+body {
+	background-color: #cfe8ff;
+}
+
+#ambulance {
+    width: 500px;
+    height:300px;
+    border: 3px solid black;
+    border-radius: 200px 5px 10px 20px;
+
+    text-align: right;
+    color:red;
+    font-family: monospace;
+    font-size: 67px;
+
+    background: linear-gradient(0deg, #ffffff 0%, #f2f2f2 20%, #ff2a2a 42%, #c40018 58%, #2f5bff 78%, #0a1f8f 100%);
+
+}
+
+.wheel {
+	width: 90px;
+    height: 90px;
+    background: #e8e8e8;
+    border: 10px solid black;
+    border-radius: 100px;
+    text-align: center;
+    animation: spin 0.0001s linear infinite;
+}
+
+#wheel-front {
+	position: relative;
+    bottom: 50px;
+    left: 70px;
+}
+
+#wheel-back {
+	position: relative;
+    bottom: 150px;
+    left: 350px;
+}
+
+@keyframes spin {
+	from { transform: rotate(0deg);}
+    to { transform: rotate(360deg);}
+}
+
+#siren {
+	position:relative;
+    left: 200px;
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    border-radius: 50px 50px 5px 5px;
+}
+
+#siren:hover {
+	animation: siren 0.00001s infinite;
+}
+
+@keyframes siren {
+	0% {background-color: black;}
+    25% {background-color: blue;}
+    75% {background-color: rgb(255, 0, 0);}
+}
+
+#emergency {
+	
+    position: absolute;
+    right: 30%;
+    top: 200px;
+    padding: 20px;
+    background: red;
+    color: white;
+
+    font-weight: bold;
+    text-align: center;
+    border: 2px solid blue;
+    border-radius: 10px;
+    transition: transform 0.000001s;
+
+}
+
+#emergency:hover {
+	transform: scale(2.5);
+}
